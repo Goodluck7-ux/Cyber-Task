@@ -8,7 +8,7 @@ export default function Cards() {
  
 
     return (
-        <>
+        <div className= 'grid grid-cols-4 gap-5 mt-5 '>
             {
                 cardItems.map((item) => (
                     <div key={item.id} className='border  space-y-1 border-gray-400 hover:border-[#1a5b4b] rounded-md p-5 bg-[#15181f] w-full '>
@@ -21,7 +21,7 @@ export default function Cards() {
                     </div>
                 ))
             }
-        </>
+        </div>
     )
 
 }
